@@ -23,3 +23,4 @@
 ```bash
 pip install -r requirements.txt
 jupyter notebook analysis/stage2_audit.ipynb
+```
